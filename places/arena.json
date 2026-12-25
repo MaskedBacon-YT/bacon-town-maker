@@ -1,0 +1,57 @@
+{
+ "about": "a round fighting ground with full stands",
+ "light": "golden",
+ "ground": "sand",
+ "things": [
+  "stands at=0,9.5 wide=13",
+  "stands at=-10.5,5 turn=60 wide=11",
+  "stands at=10.5,5 turn=-60 wide=11",
+  "stands at=-10.5,-6 turn=120 wide=11",
+  "stands at=10.5,-6 turn=240 wide=11",
+  "stands at=0,-11 turn=180 wide=13",
+  "pillar at=-6.2,8 high=6",
+  "pillar at=6.2,8 high=6",
+  "torch_stand at=-4.6,6.8",
+  "torch_stand at=4.6,6.8",
+  "torch_stand at=-6.6,-4",
+  "torch_stand at=6.6,-4"
+ ],
+ "scatter": [
+  "mountain count=8 from=80 to=110 high=26"
+ ],
+ "lanes": [],
+ "chat_spots": [
+  [
+   -3,
+   10.7,
+   0
+  ],
+  [
+   -1.8,
+   10.7,
+   0
+  ],
+  [
+   -0.6,
+   10.7,
+   0
+  ],
+  [
+   0.6,
+   10.7,
+   0
+  ],
+  [
+   1.8,
+   10.7,
+   0
+  ],
+  [
+   3,
+   10.7,
+   0
+  ]
+ ],
+ "lift_chat": true,
+ "chat_height": 1.4
+}

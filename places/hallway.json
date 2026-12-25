@@ -1,0 +1,58 @@
+{
+ "about": "school lockers on both sides",
+ "light": "inside",
+ "room": {
+  "wide": 18,
+  "deep": 4.2,
+  "high": 3.2,
+  "floor": "tile",
+  "wall": "#d9e2df"
+ },
+ "things": [
+  "lockers at=-5,1.75 count=7",
+  "lockers at=0,1.75 count=6",
+  "lockers at=5,1.75 count=7",
+  "lockers at=-4,-1.75 turn=180 count=8",
+  "lockers at=4,-1.75 turn=180 count=8",
+  "door at=-2.5,2.0",
+  "door at=2.5,2.0",
+  "ceiling_light at=-5,0",
+  "ceiling_light at=0,0",
+  "ceiling_light at=5,0",
+  "bin at=-2.9,-1.6"
+ ],
+ "scatter": [],
+ "lanes": [
+  [
+   [
+    -8,
+    0.8
+   ],
+   [
+    8,
+    0.8
+   ]
+  ]
+ ],
+ "chat_spots": [
+  [
+   -5.5,
+   0.9,
+   60
+  ],
+  [
+   -4.6,
+   1.1,
+   -70
+  ],
+  [
+   5,
+   0.9,
+   40
+  ]
+ ],
+ "free_floor": [
+  -0.6,
+  -0.3
+ ]
+}

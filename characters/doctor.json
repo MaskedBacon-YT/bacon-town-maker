@@ -1,0 +1,31 @@
+{
+ "about": "calm voice, secret plans",
+ "height": 1.8,
+ "skin": "#6b4230",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#1a1412"
+ },
+ "top": {
+  "kind": "coat",
+  "color": "#f2f3f1",
+  "second": "#7fb8bd",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#5f7f86"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "glasses"
+ ],
+ "roblox": {
+  "hair": 376548738,
+  "hair_color": "#241c1a",
+  "wear": {
+   "11884330": "glasses"
+  }
+ }
+}

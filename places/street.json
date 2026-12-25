@@ -1,0 +1,72 @@
+{
+ "about": "houses in a row, a road and a pavement",
+ "light": "day",
+ "ground": "grass",
+ "things": [
+  "road at=0,-7 wide=90",
+  "house at=-7,8 color=#cfe0d4 roof=#4a6076 lit=no door=#c8504a",
+  "house at=0.5,8.5 color=#f0dcae roof=#9a4b3f lit=no",
+  "house at=8,8 color=#c9d4e8 roof=#54506e lit=no door=#3f7d5a",
+  "house at=-15,8 color=#ecc9b4 roof=#4a6076 lit=no",
+  "house at=16,8 color=#e2dcc8 roof=#9a4b3f lit=no",
+  "house at=-8,-17 turn=180 color=#f0dcae roof=#54506e lit=no",
+  "house at=1,-17 turn=180 color=#cfe0d4 roof=#9a4b3f lit=no",
+  "house at=10,-17 turn=180 color=#ecc9b4 roof=#4a6076 lit=no",
+  "path at=0,0 wide=90 deep=7 color=#c4c0b6",
+  "fence at=-4,5 wide=5",
+  "fence at=5,5 wide=5",
+  "tree at=-3.7,6.4",
+  "tree at=4.4,6.6 high=5",
+  "tree at=-12,5.4",
+  "tree at=12.5,5.6",
+  "lamp_post at=-6,3.9 lit=no",
+  "lamp_post at=7,3.9 lit=no",
+  "hydrant at=3.2,-3",
+  "bin at=-3,4.1",
+  "car at=-9,-9 color=#4f86c6",
+  "car at=10,-5 color=#d1a63f turn=180"
+ ],
+ "scatter": [
+  "tree count=18 from=26 to=50 high=6",
+  "cloud count=7 from=90 to=120 at=0,0"
+ ],
+ "lanes": [
+  [
+   [
+    -9,
+    3.2
+   ],
+   [
+    9,
+    3.2
+   ]
+  ],
+  [
+   [
+    9,
+    4.0
+   ],
+   [
+    -9,
+    4.0
+   ]
+  ]
+ ],
+ "chat_spots": [
+  [
+   2.4,
+   4.2,
+   60
+  ],
+  [
+   3.3,
+   4.4,
+   -70
+  ],
+  [
+   -5,
+   3.7,
+   20
+  ]
+ ]
+}

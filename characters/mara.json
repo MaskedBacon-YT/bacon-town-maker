@@ -1,0 +1,28 @@
+{
+ "about": "popular girl, long hair",
+ "height": 1.6,
+ "skin": "#f6d6bd",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "long",
+  "color": "#e0b660"
+ },
+ "top": {
+  "kind": "jacket",
+  "color": "#e0648a",
+  "second": "#ffffff",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "skirt",
+  "color": "#ffffff"
+ },
+ "shoes": "#e0648a",
+ "extras": [],
+ "roblox": {
+  "hair": 62724852,
+  "hair_color": "#e6bb58",
+  "shirt": 4047886060,
+  "pants": 382537950
+ }
+}

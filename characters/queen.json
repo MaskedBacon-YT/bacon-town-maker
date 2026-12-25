@@ -1,0 +1,30 @@
+{
+ "about": "rules the town",
+ "height": 1.76,
+ "skin": "#9a6240",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "long",
+  "color": "#1d1420"
+ },
+ "top": {
+  "kind": "robe",
+  "color": "#8e2f55",
+  "second": "#f0bd3a",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "skirt",
+  "color": "#8e2f55"
+ },
+ "shoes": "#f0bd3a",
+ "extras": [
+  "crown",
+  "cape:#5a1e3a"
+ ],
+ "crowd": false,
+ "roblox": {
+  "hair": 14815761,
+  "hair_color": "#251a28"
+ }
+}

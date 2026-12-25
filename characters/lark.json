@@ -1,0 +1,25 @@
+{
+ "about": "new girl with pigtails",
+ "height": 1.6,
+ "skin": "#9a6240",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "pigtails",
+  "color": "#2a1a14"
+ },
+ "top": {
+  "kind": "overalls",
+  "color": "#f3efe4",
+  "second": "#c8504a",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#c8504a"
+ },
+ "shoes": "#f3efe4",
+ "extras": [],
+ "roblox": {
+  "hair": 48474294
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "about": "tiny kid with a cap",
+ "height": 1.35,
+ "skin": "#6b4230",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#1a1412"
+ },
+ "top": {
+  "kind": "stripes",
+  "color": "#4fa3c9",
+  "second": "#f6f1e4",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "shorts",
+  "color": "#3b4a5e"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "cap:#c8433b"
+ ],
+ "roblox": {
+  "hair": 62234425,
+  "pants": 398633812,
+  "without": [
+   "cap"
+  ]
+ }
+}

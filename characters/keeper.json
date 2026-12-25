@@ -1,0 +1,26 @@
+{
+ "about": "tall stranger in a hood",
+ "height": 2.15,
+ "skin": "#b9b4c4",
+ "eyes": "#c33b43",
+ "hair": {
+  "style": "bald",
+  "color": "#000000"
+ },
+ "top": {
+  "kind": "robe",
+  "color": "#23202e",
+  "second": "#4a3f66",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#23202e"
+ },
+ "shoes": "#15131c",
+ "extras": [
+  "hood:#23202e",
+  "cape:#1b1925"
+ ],
+ "crowd": false
+}

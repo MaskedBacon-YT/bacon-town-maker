@@ -1,0 +1,57 @@
+{
+ "about": "long tables and a food counter",
+ "light": "inside",
+ "room": {
+  "wide": 12,
+  "deep": 9,
+  "high": 3.4,
+  "floor": "tile",
+  "wall": "#efd9a8"
+ },
+ "things": [
+  "counter at=0,3.6 wide=7",
+  "table at=-2.9,.7 wide=2.6",
+  "table at=2.9,.7 wide=2.6",
+  "table at=-2.9,-2 wide=2.6",
+  "table at=2.9,-2 wide=2.6",
+  "chair at=-3.4,1.55",
+  "chair at=-2.4,1.55",
+  "chair at=2.4,1.55",
+  "chair at=3.4,1.55",
+  "window at=-3,4.45",
+  "window at=3,4.45",
+  "sign at=0,4.3 text=LUNCH high=2.5",
+  "ceiling_light at=-3,0",
+  "ceiling_light at=3,0",
+  "bin at=5.3,3.6"
+ ],
+ "scatter": [],
+ "lanes": [
+  [
+   [
+    -5,
+    2.7
+   ],
+   [
+    5,
+    2.7
+   ]
+  ]
+ ],
+ "chat_spots": [
+  [
+   -0.6,
+   2.4,
+   70
+  ],
+  [
+   0.4,
+   2.5,
+   -70
+  ]
+ ],
+ "free_floor": [
+  -0.6,
+  -0.6
+ ]
+}

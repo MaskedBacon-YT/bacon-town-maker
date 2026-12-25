@@ -1,0 +1,26 @@
+{
+ "about": "warm, always worried",
+ "height": 1.78,
+ "skin": "#f2c7a0",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "bob",
+  "color": "#6b3b26"
+ },
+ "top": {
+  "kind": "sweater",
+  "color": "#c97b5a",
+  "second": "#f3dfc0",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#54607a"
+ },
+ "shoes": "#2a2a30",
+ "extras": [],
+ "roblox": {
+  "hair": 14815761,
+  "hair_color": "#7a4630"
+ }
+}

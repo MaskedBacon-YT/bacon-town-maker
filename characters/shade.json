@@ -1,0 +1,23 @@
+{
+ "about": "a person made of shadow",
+ "height": 1.64,
+ "skin": "#15131c",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "bald",
+  "color": "#000000"
+ },
+ "top": {
+  "kind": "plain",
+  "color": "#15131c",
+  "second": "#15131c",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#15131c"
+ },
+ "shoes": "#15131c",
+ "extras": [],
+ "crowd": false
+}

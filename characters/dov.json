@@ -1,0 +1,27 @@
+{
+ "about": "class clown",
+ "height": 1.6,
+ "skin": "#6b4230",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "spiky",
+  "color": "#201713"
+ },
+ "top": {
+  "kind": "star",
+  "color": "#7a4fb5",
+  "second": "#ffd34d",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "shorts",
+  "color": "#3a3a44"
+ },
+ "shoes": "#e2574c",
+ "extras": [],
+ "roblox": {
+  "hair": 451221329,
+  "shirt": 144076358,
+  "pants": 144076760
+ }
+}

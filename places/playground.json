@@ -1,0 +1,46 @@
+{
+ "about": "swings, a slide and hiding places",
+ "light": "day",
+ "ground": "grass",
+ "things": [
+  "swings at=-4.5,4.5",
+  "slide at=4.5,4",
+  "bench at=0.4,6 ",
+  "tree at=-9,7",
+  "tree at=8.6,7.6 high=5",
+  "fence at=-6,9 wide=11",
+  "fence at=6,9 wide=11",
+  "bush at=1.9,8",
+  "bush at=-1.6,8.2",
+  "lamp_post at=2.2,6.4 lit=no"
+ ],
+ "scatter": [
+  "tree count=24 from=15 to=40 high=5.5",
+  "flowers count=16 from=5 to=14",
+  "grass count=60 from=3 to=16"
+ ],
+ "lanes": [
+  [
+   [
+    -9,
+    6.8
+   ],
+   [
+    9,
+    6.8
+   ]
+  ]
+ ],
+ "chat_spots": [
+  [
+   1.6,
+   4.6,
+   40
+  ],
+  [
+   2.4,
+   5.0,
+   -60
+  ]
+ ]
+}

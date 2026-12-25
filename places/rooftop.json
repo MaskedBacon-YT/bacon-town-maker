@@ -1,0 +1,21 @@
+{
+ "about": "high above the city",
+ "light": "night",
+ "ground": "concrete",
+ "things": [
+  "building at=-14,16 high=16",
+  "building at=-4,22 high=24 color=#56607a",
+  "building at=8,18 high=19 color=#6e6580",
+  "building at=18,14 high=13",
+  "building at=-16,-14 turn=180 high=15",
+  "building at=0,-20 turn=180 high=20",
+  "building at=16,-15 turn=180 high=17",
+  "fence at=-3,5 wide=6 color=#8b949c",
+  "fence at=3,5 wide=6 color=#8b949c",
+  "crate at=-3.6,3.2 size=1",
+  "bin at=3.4,3.6"
+ ],
+ "scatter": [],
+ "lanes": [],
+ "chat_spots": []
+}

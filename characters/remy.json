@@ -1,0 +1,28 @@
+{
+ "about": "the best friend, always a bit too calm",
+ "height": 1.6,
+ "skin": "#cf9468",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "curly",
+  "color": "#2b1d18"
+ },
+ "top": {
+  "kind": "overalls",
+  "color": "#e8c25a",
+  "second": "#3f6c8f",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#3f6c8f"
+ },
+ "shoes": "#7a4a30",
+ "extras": [],
+ "crowd": false,
+ "roblox": {
+  "hair": 16630147,
+  "shirt": 382538059,
+  "pants": 382538503
+ }
+}

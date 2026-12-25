@@ -1,0 +1,31 @@
+{
+ "about": "strict but fair",
+ "height": 1.76,
+ "skin": "#9a6240",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "ponytail",
+  "color": "#241812"
+ },
+ "top": {
+  "kind": "jacket",
+  "color": "#3f6a63",
+  "second": "#f3ead6",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "skirt",
+  "color": "#2f3a40"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "glasses"
+ ],
+ "roblox": {
+  "hair": 14815761,
+  "hair_color": "#2b1c16",
+  "wear": {
+   "11884330": "glasses"
+  }
+ }
+}

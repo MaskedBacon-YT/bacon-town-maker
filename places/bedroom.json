@@ -1,0 +1,30 @@
+{
+ "about": "Bacon's bedroom",
+ "light": "inside_night",
+ "room": {
+  "wide": 8,
+  "deep": 6.2,
+  "high": 3.1,
+  "floor": "wood",
+  "wall": "#8fa7bf"
+ },
+ "things": [
+  "bed at=-2.5,1.9",
+  "lamp at=-1.3,2.85",
+  "wardrobe at=2.7,2.65",
+  "window at=.6,3.0 sky=#24356b glow=.7",
+  "rug at=.2,.2",
+  "desk at=3.3,-.4 turn=-90",
+  "chair at=2.5,-.4 turn=90",
+  "picture at=-2.6,2.96 z=2.2",
+  "door at=-3.95,-1.4 turn=90",
+  "plant at=1.6,2.7"
+ ],
+ "scatter": [],
+ "lanes": [],
+ "chat_spots": [],
+ "free_floor": [
+  -0.6,
+  -0.4
+ ]
+}

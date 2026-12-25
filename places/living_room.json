@@ -1,0 +1,30 @@
+{
+ "about": "sofa, TV and a family table",
+ "light": "inside",
+ "room": {
+  "wide": 9,
+  "deep": 7,
+  "high": 3.2,
+  "floor": "wood",
+  "wall": "#e3cfa9"
+ },
+ "things": [
+  "sofa at=0,1.9",
+  "rug at=0,0 wide=3.6 deep=2.4",
+  "tv at=3.7,-.6 turn=-90",
+  "shelf at=-3.2,3.0",
+  "lamp at=1.7,2.5",
+  "window at=2.8,3.35",
+  "plant at=-1.8,2.9",
+  "picture at=0,3.3 z=2.1",
+  "door at=-4.4,-1 turn=90",
+  "ceiling_light at=0,.5"
+ ],
+ "scatter": [],
+ "lanes": [],
+ "chat_spots": [],
+ "free_floor": [
+  -0.6,
+  -1.2
+ ]
+}

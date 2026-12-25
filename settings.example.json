@@ -1,0 +1,8 @@
+{
+ "voice_maker": "free",
+ "voice": "story",
+ "speed": 12,
+ "quality": "good",
+ "engine": "auto",
+ "workers": 0
+}

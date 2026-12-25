@@ -1,0 +1,32 @@
+{
+ "about": "skater with a beanie",
+ "height": 1.6,
+ "skin": "#f2c7a0",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#b98a4a"
+ },
+ "top": {
+  "kind": "hoodie",
+  "color": "#5a6472",
+  "second": "#ffffff",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#8a7a5c"
+ },
+ "shoes": "#c8433b",
+ "extras": [
+  "beanie:#d9a13a"
+ ],
+ "roblox": {
+  "hair": 32278814,
+  "shirt": 144076436,
+  "pants": 382538503,
+  "without": [
+   "beanie"
+  ]
+ }
+}

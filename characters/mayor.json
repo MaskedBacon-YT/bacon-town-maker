@@ -1,0 +1,30 @@
+{
+ "about": "smiles too much",
+ "height": 1.88,
+ "skin": "#f6d6bd",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#8f8c8a"
+ },
+ "top": {
+  "kind": "suit",
+  "color": "#2b2f3f",
+  "second": "#d9a441",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#2b2f3f"
+ },
+ "shoes": "#15151a",
+ "extras": [
+  "tophat:#1d1e27",
+  "medal"
+ ],
+ "roblox": {
+  "wear": {
+   "1029025": "tophat"
+  }
+ }
+}

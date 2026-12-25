@@ -1,0 +1,30 @@
+{
+ "about": "tired dad",
+ "height": 1.86,
+ "skin": "#f2c7a0",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#5a4436"
+ },
+ "top": {
+  "kind": "suit",
+  "color": "#54607a",
+  "second": "#b3343c",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#3d475c"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "glasses"
+ ],
+ "roblox": {
+  "hair": 83013207,
+  "wear": {
+   "11884330": "glasses"
+  }
+ }
+}

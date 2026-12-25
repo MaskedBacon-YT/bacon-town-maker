@@ -1,0 +1,28 @@
+{
+ "about": "the hero, everybody knows this hair",
+ "height": 1.62,
+ "skin": "#f2c7a0",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "strips",
+  "color": "#8a4a2a"
+ },
+ "top": {
+  "kind": "hoodie",
+  "color": "#c8433b",
+  "second": "#ffffff",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#2f3b55"
+ },
+ "shoes": "#f0ece2",
+ "extras": [],
+ "crowd": false,
+ "roblox": {
+  "hair": 63690008,
+  "shirt": 398633584,
+  "pants": 382537569
+ }
+}

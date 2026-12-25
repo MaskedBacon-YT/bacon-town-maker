@@ -1,0 +1,24 @@
+{
+ "about": "follows every rule",
+ "height": 1.84,
+ "skin": "#cf9468",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#2a211d"
+ },
+ "top": {
+  "kind": "badge",
+  "color": "#34507e",
+  "second": "#f0c64e",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#22314f"
+ },
+ "shoes": "#15151a",
+ "extras": [
+  "cap:#22314f"
+ ]
+}

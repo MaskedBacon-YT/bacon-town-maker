@@ -1,0 +1,25 @@
+{
+ "about": "artist with a bun",
+ "height": 1.6,
+ "skin": "#f6d6bd",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "bun",
+  "color": "#1f1a24"
+ },
+ "top": {
+  "kind": "apron",
+  "color": "#e6a7b4",
+  "second": "#f6efe2",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "skirt",
+  "color": "#7b4c7a"
+ },
+ "shoes": "#efe6da",
+ "extras": [],
+ "roblox": {
+  "hair": 451220849
+ }
+}

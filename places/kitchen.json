@@ -1,0 +1,31 @@
+{
+ "about": "table for four, fridge and counter",
+ "light": "inside",
+ "room": {
+  "wide": 8,
+  "deep": 6.2,
+  "high": 3.1,
+  "floor": "checker",
+  "wall": "#bfd4c4"
+ },
+ "things": [
+  "counter at=-.6,2.6 wide=4.4",
+  "fridge at=2.6,2.6",
+  "table at=0,.3 wide=2",
+  "chair at=-.5,1.15",
+  "chair at=.5,1.15",
+  "chair at=-1.4,.3 turn=90",
+  "chair at=1.4,.3 turn=-90",
+  "window at=-.6,3.05 z=2",
+  "picture at=3.9,0 turn=-90",
+  "door at=-3.95,0 turn=90",
+  "ceiling_light at=0,.3"
+ ],
+ "scatter": [],
+ "lanes": [],
+ "chat_spots": [],
+ "free_floor": [
+  1.6,
+  -1.7
+ ]
+}

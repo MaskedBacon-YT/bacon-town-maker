@@ -1,0 +1,32 @@
+{
+ "about": "quiet boy with glasses",
+ "height": 1.6,
+ "skin": "#f6d6bd",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#3b2a24"
+ },
+ "top": {
+  "kind": "sweater",
+  "color": "#3f7d5a",
+  "second": "#e9dfc4",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#6b5a48"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "glasses"
+ ],
+ "roblox": {
+  "hair": 376548738,
+  "shirt": 398635081,
+  "pants": 382537569,
+  "wear": {
+   "11884330": "glasses"
+  }
+ }
+}

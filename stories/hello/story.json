@@ -1,0 +1,13 @@
+{
+ "title": "Hello",
+ "about": "A six second test. If this works, everything works.",
+ "voice": "story", "speed": 12, "music": "tense", "colours": "film",
+ "cast": {"Bacon": "bacon", "Remy": "remy"},
+ "scenes": [{
+  "place": "lantern_square", "light": "dusk", "people": 3,
+  "stand": {"Bacon": [-0.5, 0, "camera"], "Remy": [1.0, 0.2, "camera"]},
+  "lines": [
+   {"say": "Your town is ready.", "do": ["Bacon wave", "Remy hide_item candle"], "shots": ["two Bacon Remy from=0"]},
+   {"say": "But one of us is hiding something.", "do": ["Bacon turn to=Remy @one", "Bacon shock @hiding", "Remy face smug @hiding"],
+    "shots": ["wide Bacon Remy from=15", "behind Remy @hiding"], "wait": 0.5}]}]
+}

@@ -1,0 +1,25 @@
+{
+ "about": "gives everyone bread",
+ "height": 1.82,
+ "skin": "#f2c7a0",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "short",
+  "color": "#7a4a30"
+ },
+ "top": {
+  "kind": "apron",
+  "color": "#d9d2c3",
+  "second": "#ffffff",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#6b5a48"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "chefhat",
+  "beard:#7a4a30"
+ ]
+}

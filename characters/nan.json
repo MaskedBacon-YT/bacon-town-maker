@@ -1,0 +1,31 @@
+{
+ "about": "grandmother who knows the old rules",
+ "height": 1.55,
+ "skin": "#f6d6bd",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "bun",
+  "color": "#d9d6d2"
+ },
+ "top": {
+  "kind": "coat",
+  "color": "#7d5a86",
+  "second": "#eadcec",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "skirt",
+  "color": "#5b4566"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "glasses"
+ ],
+ "roblox": {
+  "hair": 62724852,
+  "hair_color": "#d6d3d0",
+  "wear": {
+   "11884330": "glasses"
+  }
+ }
+}

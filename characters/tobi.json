@@ -1,0 +1,27 @@
+{
+ "about": "fast kid, always running",
+ "height": 1.6,
+ "skin": "#9a6240",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "mohawk",
+  "color": "#17120f"
+ },
+ "top": {
+  "kind": "stripes",
+  "color": "#f08a3c",
+  "second": "#ffffff",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "shorts",
+  "color": "#2d3e66"
+ },
+ "shoes": "#ffffff",
+ "extras": [],
+ "roblox": {
+  "hair": 17877340,
+  "shirt": 4047884939,
+  "pants": 382537950
+ }
+}

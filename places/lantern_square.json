@@ -1,0 +1,79 @@
+{
+ "about": "an old stone square, a lantern at every door",
+ "light": "dusk",
+ "ground": "stone",
+ "things": [
+  "house at=-7.5,8 turn=24 color=#d9c4a2 roof=#3f6f78",
+  "wall_lantern at=-5.7,5.3 turn=24",
+  "house at=0,10.5 color=#cfa98a roof=#6a4a68 floors=2 door=#3f5f7a",
+  "wall_lantern at=1.1,8.2",
+  "house at=7.8,8 turn=-24 color=#c9b9c8 roof=#a5533f",
+  "wall_lantern at=6.2,5.2 turn=-24",
+  "house at=-13,0 turn=78 color=#b9c1a6 roof=#56506e floors=2",
+  "house at=13,0 turn=-78 color=#e0c9a4 roof=#3f6f78 floors=2",
+  "house at=-12,-19 turn=150 color=#d9c4a2 roof=#a5533f",
+  "house at=0,-23 turn=180 color=#c9b9c8 roof=#3f6f78 floors=2",
+  "house at=12,-19 turn=210 color=#cfa98a roof=#56506e",
+  "tower at=-15,17 high=13",
+  "well at=-4.6,2.6",
+  "lantern_post at=4.3,3.6 turn=180",
+  "lantern_post at=-3.0,6.2",
+  "lantern_post at=-7,-6",
+  "lantern_post at=7,-6 turn=180",
+  "bench at=4.6,5.0 turn=-20",
+  "barrel at=2.6,8.2",
+  "crate at=-2.6,8.4 turn=12",
+  "stall at=9.4,2.4 turn=-60",
+  "bush at=-5,7",
+  "bush at=5,7",
+  "bunting at=0,6.4 wide=12 z=5"
+ ],
+ "scatter": [
+  "pine count=26 from=26 to=52 high=7",
+  "mountain count=9 from=95 to=130 high=30 front=0"
+ ],
+ "lanes": [
+  [
+   [
+    -9,
+    3.2
+   ],
+   [
+    9,
+    3.2
+   ]
+  ],
+  [
+   [
+    9,
+    4.0
+   ],
+   [
+    -9,
+    4.0
+   ]
+  ]
+ ],
+ "chat_spots": [
+  [
+   2.9,
+   6.2,
+   30
+  ],
+  [
+   3.9,
+   6.6,
+   -60
+  ],
+  [
+   -1.7,
+   6.6,
+   40
+  ],
+  [
+   -6.6,
+   3.6,
+   100
+  ]
+ ]
+}

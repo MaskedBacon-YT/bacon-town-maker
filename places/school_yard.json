@@ -1,0 +1,68 @@
+{
+ "about": "in front of the school",
+ "light": "day",
+ "ground": "grass",
+ "things": [
+  "school at=0,13",
+  "path at=0,4 wide=4.5 deep=12",
+  "tree at=-7,6",
+  "tree at=7.5,6.4 high=5",
+  "bench at=-4.6,4.4 turn=20",
+  "bench at=4.8,4.4 turn=-20",
+  "lamp_post at=-3,6 lit=no",
+  "sign at=-6,2.6 text=SCHOOL",
+  "bush at=5,8",
+  "bush at=-5,8",
+  "fence at=-13,3 wide=9",
+  "fence at=13,3 wide=9",
+  "road at=0,-10 wide=90",
+  "bin at=3.4,5"
+ ],
+ "scatter": [
+  "tree count=22 from=24 to=46 high=6"
+ ],
+ "lanes": [
+  [
+   [
+    -9,
+    3.2
+   ],
+   [
+    9,
+    3.2
+   ]
+  ],
+  [
+   [
+    9,
+    4.0
+   ],
+   [
+    -9,
+    4.0
+   ]
+  ]
+ ],
+ "chat_spots": [
+  [
+   -2.7,
+   4.4,
+   50
+  ],
+  [
+   -1.8,
+   4.9,
+   -80
+  ],
+  [
+   2.4,
+   4.8,
+   30
+  ],
+  [
+   3.3,
+   5.4,
+   -50
+  ]
+ ]
+}

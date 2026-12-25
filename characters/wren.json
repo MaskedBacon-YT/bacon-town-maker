@@ -1,0 +1,27 @@
+{
+ "about": "bookworm in a scarf",
+ "height": 1.6,
+ "skin": "#cf9468",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "bob",
+  "color": "#5a3522"
+ },
+ "top": {
+  "kind": "coat",
+  "color": "#6a7f4a",
+  "second": "#e8dcc0",
+  "sleeves": "long"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#4a3b32"
+ },
+ "shoes": "#2a2a30",
+ "extras": [
+  "scarf:#c96a3a"
+ ],
+ "roblox": {
+  "hair": 1772336109
+ }
+}

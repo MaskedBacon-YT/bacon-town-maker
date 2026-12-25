@@ -1,0 +1,60 @@
+{
+ "about": "stalls and lights in the snow",
+ "light": "snow",
+ "ground": "snow",
+ "things": [
+  "stall at=-4.6,4.6 turn=22 name=COCOA",
+  "stall at=4.8,4.6 turn=-22 color=#3f7d5a name=TOYS",
+  "holiday_tree at=0,6.8 big=1.25",
+  "house at=-10,9 turn=30 color=#cfa98a roof=#e9f0f7",
+  "house at=10,9 turn=-30 color=#d9c4a2 roof=#e9f0f7",
+  "house at=0,14 color=#c9b9c8 roof=#e9f0f7 floors=2",
+  "snowman at=2.4,4.4 turn=-20",
+  "lantern_post at=-2.6,5.6",
+  "bench at=-1.6,8.4",
+  "bunting at=0,5 wide=11 z=4.4"
+ ],
+ "scatter": [
+  "pine count=30 from=20 to=44 high=7 snow=yes"
+ ],
+ "lanes": [
+  [
+   [
+    -9,
+    3.2
+   ],
+   [
+    9,
+    3.2
+   ]
+  ],
+  [
+   [
+    9,
+    4.0
+   ],
+   [
+    -9,
+    4.0
+   ]
+  ]
+ ],
+ "chat_spots": [
+  [
+   -3,
+   3.7,
+   120
+  ],
+  [
+   3.4,
+   3.4,
+   200
+  ],
+  [
+   1.6,
+   8,
+   20
+  ]
+ ],
+ "weather": "snow"
+}

@@ -1,0 +1,38 @@
+{
+ "about": "rows of desks and a green board",
+ "light": "inside",
+ "room": {
+  "wide": 10,
+  "deep": 8,
+  "high": 3.3,
+  "floor": "tile",
+  "wall": "#dcd8b8"
+ },
+ "things": [
+  "board at=0,3.9 text=RULES",
+  "desk at=-2.2,.6",
+  "desk at=0,.6",
+  "desk at=2.2,.6",
+  "desk at=-2.2,-1.4",
+  "desk at=2.2,-1.4",
+  "chair at=-2.2,-.1 turn=180",
+  "chair at=0,-.1 turn=180",
+  "chair at=2.2,-.1 turn=180",
+  "chair at=-2.2,-2.1 turn=180",
+  "chair at=2.2,-2.1 turn=180",
+  "window at=-4.95,1 turn=90",
+  "window at=-4.95,-1.6 turn=90",
+  "shelf at=3.9,3.7",
+  "door at=4.95,-1.8 turn=-90",
+  "ceiling_light at=-2,0",
+  "ceiling_light at=2,0",
+  "plant at=-4.3,3.4"
+ ],
+ "scatter": [],
+ "lanes": [],
+ "chat_spots": [],
+ "free_floor": [
+  -0.6,
+  -1.6
+ ]
+}

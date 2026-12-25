@@ -1,0 +1,27 @@
+{
+ "about": "brave girl, red ponytail",
+ "height": 1.6,
+ "skin": "#f2c7a0",
+ "eyes": "#3a2a22",
+ "hair": {
+  "style": "ponytail",
+  "color": "#c2562e"
+ },
+ "top": {
+  "kind": "star",
+  "color": "#3b5fa8",
+  "second": "#f6cf57",
+  "sleeves": "short"
+ },
+ "bottom": {
+  "kind": "long",
+  "color": "#38414f"
+ },
+ "shoes": "#d8d3c8",
+ "extras": [],
+ "roblox": {
+  "hair": 62724852,
+  "shirt": 398634295,
+  "pants": 382537569
+ }
+}
